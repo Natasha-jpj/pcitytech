@@ -1,0 +1,89 @@
+{
+  "companies": [
+    {
+      "slug": "pcity-tech",
+      "name": "Pcity Tech",
+      "tagline": "Ship fast. Scale safely.",
+      "heroImage": "/herooo.jpg",
+      "introTitle": "Introducing Pcity Tech",
+      "introText": "Websites, apps, and end-to-end digital marketing.",
+      "skills": [
+        "Next.js",
+        "React",
+        "Node",
+        "Figma",
+        "SEO"
+      ],
+      "services": [
+        {
+          "slug": "web",
+          "title": "Websites",
+          "blurb": "Next.js/Tailwind high-performance websites.",
+          "icon": "💻",
+          "color": "#1e40af",
+          "videoPoster": "/web.jpg",
+          "videoSrc": "/web.mp4"
+        },
+        {
+          "slug": "test",
+          "title": "udsghasjgdiusa",
+          "blurb": "...",
+          "icon": "✨",
+          "color": "#1e40af",
+          "videoPoster": "",
+          "videoSrc": ""
+        }
+      ],
+      "departments": [
+        {
+          "name": "IT",
+          "team": [
+            {
+              "name": "Sagol Ghale Gurung",
+              "role": "CEO",
+              "bio": "Founder & strategist—vision, partnerships, growth.",
+              "photo": "/team/sagol.jpg"
+            },
+            {
+              "name": "Rabin Shrestha",
+              "role": "CTO",
+              "bio": "Tech lead—architecture and engineering culture.",
+              "photo": "/team/rabin.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Digital Marketing",
+          "team": [
+            {
+              "name": "Natasha Shrestha",
+              "role": "Creative Producer",
+              "bio": "Content + brand polish across channels.",
+              "photo": "/team/natasha.jpg"
+            }
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "slug": "test",
+          "title": "Paradox City Corporate Website",
+          "description": "Next.js + Tailwind + ISR. Optimized for speed, SEO and conversion.",
+          "tags": [
+            "Next.js",
+            "Tailwind",
+            "SEO"
+          ],
+          "thumb": "/herooo.jpg",
+          "link": "#",
+          "isPublic": true
+        }
+      ],
+      "contact": {
+        "email": "hello@pcity.com",
+        "phone": "+977-9800000000",
+        "location": "Kathmandu, Nepal"
+      }
+    }
+  ]
+}
